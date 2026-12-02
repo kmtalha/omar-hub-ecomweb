@@ -14,8 +14,9 @@ window.STORE_CONFIG = {
     appId: "1:765467698598:web:3af569d58a8d9193789b67"
   },
 
-  // 2) The email address of your admin account (the same one you create in Firebase Authentication)
-  adminEmail: "kafikhan11@gmail.com",
+  // 2) Leave empty. Your admin email is NOT stored here because this file is public.
+  //    Only Firestore rules (set in the Firebase console) decide who may edit the shop.
+  adminEmail: "",
 
   // 3) Cloudinary (free photo hosting): cloud name + an UNSIGNED upload preset
   cloudinary: {
